@@ -1,0 +1,55 @@
+{
+  "source": "/Users/echoguzman/Desktop/Profile photos",
+  "count": 6,
+  "avatar": {
+    "name": "KV101353copy.jpg",
+    "avatar": "assets/thumbs/avatar.webp",
+    "thumb": "assets/thumbs/KV101353copy.webp",
+    "full": "../Profile photos/KV101353copy.jpg",
+    "fallbackSrc": "../Profile photos/KV101353copy.jpg"
+  },
+  "photos": [
+    {
+      "name": "KV101353copy.jpg",
+      "thumb": "assets/thumbs/KV101353copy.webp",
+      "lightbox": "assets/thumbs/KV101353copy_lg.webp",
+      "full": "../Profile photos/KV101353copy.jpg",
+      "fallbackSrc": "../Profile photos/KV101353copy.jpg"
+    },
+    {
+      "name": "echo21.jpg",
+      "thumb": "assets/thumbs/echo21.webp",
+      "lightbox": "assets/thumbs/echo21_lg.webp",
+      "full": "../Profile photos/echo21.jpg",
+      "fallbackSrc": "../Profile photos/echo21.jpg"
+    },
+    {
+      "name": "IMG_20180106_222639.jpg",
+      "thumb": "assets/thumbs/IMG_20180106_222639.webp",
+      "lightbox": "assets/thumbs/IMG_20180106_222639_lg.webp",
+      "full": "../Profile photos/IMG_20180106_222639.jpg",
+      "fallbackSrc": "../Profile photos/IMG_20180106_222639.jpg"
+    },
+    {
+      "name": "IMG_20200919_224612_331.jpg",
+      "thumb": "assets/thumbs/IMG_20200919_224612_331.webp",
+      "lightbox": "assets/thumbs/IMG_20200919_224612_331_lg.webp",
+      "full": "../Profile photos/IMG_20200919_224612_331.jpg",
+      "fallbackSrc": "../Profile photos/IMG_20200919_224612_331.jpg"
+    },
+    {
+      "name": "IMG_20211110_073244_775.jpg",
+      "thumb": "assets/thumbs/IMG_20211110_073244_775.webp",
+      "lightbox": "assets/thumbs/IMG_20211110_073244_775_lg.webp",
+      "full": "../Profile photos/IMG_20211110_073244_775.jpg",
+      "fallbackSrc": "../Profile photos/IMG_20211110_073244_775.jpg"
+    },
+    {
+      "name": "PSX_20211102_231849.jpg",
+      "thumb": "assets/thumbs/PSX_20211102_231849.webp",
+      "lightbox": "assets/thumbs/PSX_20211102_231849_lg.webp",
+      "full": "../Profile photos/PSX_20211102_231849.jpg",
+      "fallbackSrc": "../Profile photos/PSX_20211102_231849.jpg"
+    }
+  ]
+}
