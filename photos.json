@@ -1,6 +1,6 @@
 {
   "source": "/Users/echoguzman/Desktop/Profile photos",
-  "count": 6,
+  "count": 7,
   "avatar": {
     "name": "KV101353copy.jpg",
     "avatar": "assets/thumbs/avatar.webp",
@@ -22,6 +22,13 @@
       "lightbox": "assets/thumbs/echo21_lg.webp",
       "full": "../Profile photos/echo21.jpg",
       "fallbackSrc": "../Profile photos/echo21.jpg"
+    },
+    {
+      "name": "echo_porch.jpg",
+      "thumb": "assets/thumbs/echo_porch.webp",
+      "lightbox": "assets/thumbs/echo_porch_lg.webp",
+      "full": "../Profile photos/echo_porch.jpg",
+      "fallbackSrc": "../Profile photos/echo_porch.jpg"
     },
     {
       "name": "IMG_20180106_222639.jpg",
