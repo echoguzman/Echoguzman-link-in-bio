@@ -13,6 +13,7 @@ const PHOTO_FOCAL_POSITIONS = {
   "PSX_20211102_231849.jpg": "48% 16%",
   "echo21.jpg": "48% 28%",
   "echo_porch.jpg": "50% 42%",
+  "echo_studio.jpg": "70% 24%",
 };
 
 // Static fallback list (used only when index.html is opened directly without server.py)
@@ -22,6 +23,7 @@ const STATIC_FALLBACK_PHOTOS = [
   "IMG_20211110_073244_775.jpg",
   "echo21.jpg",
   "echo_porch.jpg",
+  "echo_studio.jpg",
   "PSX_20211102_231849.jpg",
   "IMG_20200919_224612_331.jpg",
 ];
